@@ -1,0 +1,40 @@
+# Django Face Recognition Attendance System - Development Requirements
+# =================================================================
+# Additional dependencies for development and testing
+
+# Testing Framework
+pytest==8.3.3
+pytest-django==4.9.0
+pytest-cov==6.0.0
+factory-boy==3.3.1
+
+# Code Quality and Formatting
+black==24.10.0
+flake8==7.1.1
+isort==5.13.2
+mypy==1.13.0
+
+# Documentation
+sphinx==8.1.3
+sphinx-rtd-theme==3.0.2
+
+# Performance Monitoring
+psutil==6.1.0
+memory-profiler==0.61.0
+django-debug-toolbar==5.1.0
+
+# Development Utilities
+django-extensions==4.1
+ipython==8.31.0
+jupyter==1.1.1
+
+# Database Tools (if using PostgreSQL in development)
+psycopg2-binary==2.9.10
+
+# Security Testing
+bandit==1.8.0
+safety==3.2.11
+
+# Environment Management
+python-decouple==3.8
+python-dotenv==1.0.1
